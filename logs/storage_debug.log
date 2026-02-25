@@ -1,0 +1,20 @@
+2026-02-14 20:22:57 - POST Request: Array
+(
+    [action] => create_request
+    [csrf_token] => 5015396e43e13027927dfe1b10372312303a29e3980c7127b817b0fca1d44d43
+    [type] => books
+    [item_data] => {"id":"15","title":"The Elements of Typographic Style","author":"Robert Bringhurst","isbn":"9780881792126","category":null,"category_id":"4","publisher":"Hartley & Marks","year_published":"2012","price":"39.95","description":"Definitive guide to typography, covering everything from letterforms to page layout.","is_active":"1","created_at":"2026-02-12 02:15:25","updated_at":null,"total_copies":"3","available_copies":"1","category_name":"Arts","section_code":"D","default_section":"D","shelf_recommendation":"1","row_recommendation":"1","slot_recommendation":"1"}
+    [quantity] => 1
+    [reason] => asdasd
+)
+
+2026-02-14 20:25:51 - POST Request: Array
+(
+    [action] => create_request
+    [csrf_token] => 5015396e43e13027927dfe1b10372312303a29e3980c7127b817b0fca1d44d43
+    [type] => books
+    [item_data] => {"id":"15","title":"The Elements of Typographic Style","author":"Robert Bringhurst","isbn":"9780881792126","category":null,"category_id":"4","publisher":"Hartley & Marks","year_published":"2012","price":"39.95","description":"Definitive guide to typography, covering everything from letterforms to page layout.","is_active":"1","created_at":"2026-02-12 02:15:25","updated_at":null,"total_copies":"3","available_copies":"1","category_name":"Arts","section_code":"D","default_section":"D","shelf_recommendation":"1","row_recommendation":"1","slot_recommendation":"1"}
+    [quantity] => 1
+    [reason] => asd
+)
+

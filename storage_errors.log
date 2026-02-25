@@ -1,0 +1,294 @@
+[14-Feb-2026 20:06:03 UTC] Database connection successful
+[14-Feb-2026 20:06:04 UTC] Database connection successful
+[14-Feb-2026 20:06:08 UTC] Database connection successful
+[14-Feb-2026 20:06:08 UTC] Processing action: create_request
+[14-Feb-2026 20:06:08 UTC] Creating request for books: The Pragmatic Programmer: From Journeyman to Master
+[14-Feb-2026 20:06:08 UTC] Item data: Array
+(
+    [id] => 2
+    [title] => The Pragmatic Programmer: From Journeyman to Master
+    [author] => Andrew Hunt & David Thomas
+    [isbn] => 9780201616224
+    [category] => 
+    [category_id] => 1
+    [publisher] => Addison-Wesley
+    [year_published] => 1999
+    [price] => 49.99
+    [description] => A classic book on software development that covers topics from career advice to technical practices, helping programmers become more effective and pragmatic in their work.
+    [is_active] => 1
+    [created_at] => 2026-02-12 02:15:25
+    [updated_at] => 
+    [total_copies] => 5
+    [available_copies] => 3
+    [category_name] => Information Technology
+    [section_code] => A
+    [default_section] => A
+    [shelf_recommendation] => 1
+    [row_recommendation] => 1
+    [slot_recommendation] => 1
+)
+
+[14-Feb-2026 20:06:08 UTC] === storageCreateRequest started ===
+[14-Feb-2026 20:06:08 UTC] Type: books, User: null
+[14-Feb-2026 20:06:08 UTC] Generated request ID: REQ-20260214-6990D5B0A9646
+[14-Feb-2026 20:06:08 UTC] Quantity: 1, Reason: sss
+[14-Feb-2026 20:06:08 UTC] Executing INSERT with params: {
+    ":request_id": "REQ-20260214-6990D5B0A9646",
+    ":type": "books",
+    ":remote_id": "2",
+    ":title": "The Pragmatic Programmer: From Journeyman to Master",
+    ":author": "Andrew Hunt & David Thomas",
+    ":isbn": "9780201616224",
+    ":publisher": "Addison-Wesley",
+    ":year_published": "1999",
+    ":price": "49.99",
+    ":description": "A classic book on software development that covers topics from career advice to technical practices, helping programmers become more effective and pragmatic in their work.",
+    ":cover_image": null,
+    ":quantity": 1,
+    ":reason": "sss",
+    ":requested_by": null
+}
+[14-Feb-2026 20:06:08 UTC] EXCEPTION in storageCreateRequest: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'type' at row 1
+[14-Feb-2026 20:06:08 UTC] Stack trace: #0 /home/libray.bcp-sms2.com/public_html/public/storage.php(213): PDOStatement->execute()
+#1 /home/libray.bcp-sms2.com/public_html/public/storage.php(83): storageCreateRequest()
+#2 {main}
+[14-Feb-2026 20:06:08 UTC] === storageCreateRequest failed ===
+[14-Feb-2026 20:06:08 UTC] Request creation failed: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'type' at row 1
+[14-Feb-2026 20:06:08 UTC] Stack trace: #0 /home/libray.bcp-sms2.com/public_html/public/storage.php(213): PDOStatement->execute()
+#1 /home/libray.bcp-sms2.com/public_html/public/storage.php(83): storageCreateRequest()
+#2 {main}
+[14-Feb-2026 20:06:25 UTC] Database connection successful
+[14-Feb-2026 20:06:25 UTC] Processing action: create_request
+[14-Feb-2026 20:06:25 UTC] Creating request for books: The Pragmatic Programmer: From Journeyman to Master
+[14-Feb-2026 20:06:25 UTC] Item data: Array
+(
+    [id] => 2
+    [title] => The Pragmatic Programmer: From Journeyman to Master
+    [author] => Andrew Hunt & David Thomas
+    [isbn] => 9780201616224
+    [category] => 
+    [category_id] => 1
+    [publisher] => Addison-Wesley
+    [year_published] => 1999
+    [price] => 49.99
+    [description] => A classic book on software development that covers topics from career advice to technical practices, helping programmers become more effective and pragmatic in their work.
+    [is_active] => 1
+    [created_at] => 2026-02-12 02:15:25
+    [updated_at] => 
+    [total_copies] => 5
+    [available_copies] => 3
+    [category_name] => Information Technology
+    [section_code] => A
+    [default_section] => A
+    [shelf_recommendation] => 1
+    [row_recommendation] => 1
+    [slot_recommendation] => 1
+)
+
+[14-Feb-2026 20:06:25 UTC] === storageCreateRequest started ===
+[14-Feb-2026 20:06:25 UTC] Type: books, User: null
+[14-Feb-2026 20:06:25 UTC] Generated request ID: REQ-20260214-6990D5C11836D
+[14-Feb-2026 20:06:25 UTC] Quantity: 1, Reason: sss
+[14-Feb-2026 20:06:25 UTC] Executing INSERT with params: {
+    ":request_id": "REQ-20260214-6990D5C11836D",
+    ":type": "books",
+    ":remote_id": "2",
+    ":title": "The Pragmatic Programmer: From Journeyman to Master",
+    ":author": "Andrew Hunt & David Thomas",
+    ":isbn": "9780201616224",
+    ":publisher": "Addison-Wesley",
+    ":year_published": "1999",
+    ":price": "49.99",
+    ":description": "A classic book on software development that covers topics from career advice to technical practices, helping programmers become more effective and pragmatic in their work.",
+    ":cover_image": null,
+    ":quantity": 1,
+    ":reason": "sss",
+    ":requested_by": null
+}
+[14-Feb-2026 20:06:25 UTC] EXCEPTION in storageCreateRequest: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'type' at row 1
+[14-Feb-2026 20:06:25 UTC] Stack trace: #0 /home/libray.bcp-sms2.com/public_html/public/storage.php(213): PDOStatement->execute()
+#1 /home/libray.bcp-sms2.com/public_html/public/storage.php(83): storageCreateRequest()
+#2 {main}
+[14-Feb-2026 20:06:25 UTC] === storageCreateRequest failed ===
+[14-Feb-2026 20:06:25 UTC] Request creation failed: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'type' at row 1
+[14-Feb-2026 20:06:25 UTC] Stack trace: #0 /home/libray.bcp-sms2.com/public_html/public/storage.php(213): PDOStatement->execute()
+#1 /home/libray.bcp-sms2.com/public_html/public/storage.php(83): storageCreateRequest()
+#2 {main}
+[14-Feb-2026 20:06:26 UTC] Database connection successful
+[14-Feb-2026 20:06:29 UTC] Database connection successful
+[14-Feb-2026 20:06:29 UTC] Processing action: create_request
+[14-Feb-2026 20:06:29 UTC] Creating request for books: The Elements of Typographic Style
+[14-Feb-2026 20:06:29 UTC] Item data: Array
+(
+    [id] => 15
+    [title] => The Elements of Typographic Style
+    [author] => Robert Bringhurst
+    [isbn] => 9780881792126
+    [category] => 
+    [category_id] => 4
+    [publisher] => Hartley & Marks
+    [year_published] => 2012
+    [price] => 39.95
+    [description] => Definitive guide to typography, covering everything from letterforms to page layout.
+    [is_active] => 1
+    [created_at] => 2026-02-12 02:15:25
+    [updated_at] => 
+    [total_copies] => 3
+    [available_copies] => 1
+    [category_name] => Arts
+    [section_code] => D
+    [default_section] => D
+    [shelf_recommendation] => 1
+    [row_recommendation] => 1
+    [slot_recommendation] => 1
+)
+
+[14-Feb-2026 20:06:29 UTC] === storageCreateRequest started ===
+[14-Feb-2026 20:06:29 UTC] Type: books, User: null
+[14-Feb-2026 20:06:29 UTC] Generated request ID: REQ-20260214-6990D5C596D56
+[14-Feb-2026 20:06:29 UTC] Quantity: 1, Reason: asd
+[14-Feb-2026 20:06:29 UTC] Executing INSERT with params: {
+    ":request_id": "REQ-20260214-6990D5C596D56",
+    ":type": "books",
+    ":remote_id": "15",
+    ":title": "The Elements of Typographic Style",
+    ":author": "Robert Bringhurst",
+    ":isbn": "9780881792126",
+    ":publisher": "Hartley & Marks",
+    ":year_published": "2012",
+    ":price": "39.95",
+    ":description": "Definitive guide to typography, covering everything from letterforms to page layout.",
+    ":cover_image": null,
+    ":quantity": 1,
+    ":reason": "asd",
+    ":requested_by": null
+}
+[14-Feb-2026 20:06:29 UTC] EXCEPTION in storageCreateRequest: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'type' at row 1
+[14-Feb-2026 20:06:29 UTC] Stack trace: #0 /home/libray.bcp-sms2.com/public_html/public/storage.php(213): PDOStatement->execute()
+#1 /home/libray.bcp-sms2.com/public_html/public/storage.php(83): storageCreateRequest()
+#2 {main}
+[14-Feb-2026 20:06:29 UTC] === storageCreateRequest failed ===
+[14-Feb-2026 20:06:29 UTC] Request creation failed: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'type' at row 1
+[14-Feb-2026 20:06:29 UTC] Stack trace: #0 /home/libray.bcp-sms2.com/public_html/public/storage.php(213): PDOStatement->execute()
+#1 /home/libray.bcp-sms2.com/public_html/public/storage.php(83): storageCreateRequest()
+#2 {main}
+[14-Feb-2026 20:06:43 UTC] Database connection successful
+[14-Feb-2026 20:06:43 UTC] Processing action: create_request
+[14-Feb-2026 20:06:43 UTC] Creating request for books: The Elements of Typographic Style
+[14-Feb-2026 20:06:43 UTC] Item data: Array
+(
+    [id] => 15
+    [title] => The Elements of Typographic Style
+    [author] => Robert Bringhurst
+    [isbn] => 9780881792126
+    [category] => 
+    [category_id] => 4
+    [publisher] => Hartley & Marks
+    [year_published] => 2012
+    [price] => 39.95
+    [description] => Definitive guide to typography, covering everything from letterforms to page layout.
+    [is_active] => 1
+    [created_at] => 2026-02-12 02:15:25
+    [updated_at] => 
+    [total_copies] => 3
+    [available_copies] => 1
+    [category_name] => Arts
+    [section_code] => D
+    [default_section] => D
+    [shelf_recommendation] => 1
+    [row_recommendation] => 1
+    [slot_recommendation] => 1
+)
+
+[14-Feb-2026 20:06:43 UTC] === storageCreateRequest started ===
+[14-Feb-2026 20:06:43 UTC] Type: books, User: null
+[14-Feb-2026 20:06:43 UTC] Generated request ID: REQ-20260214-6990D5D3DEE3C
+[14-Feb-2026 20:06:43 UTC] Quantity: 1, Reason: asd
+[14-Feb-2026 20:06:43 UTC] Executing INSERT with params: {
+    ":request_id": "REQ-20260214-6990D5D3DEE3C",
+    ":type": "books",
+    ":remote_id": "15",
+    ":title": "The Elements of Typographic Style",
+    ":author": "Robert Bringhurst",
+    ":isbn": "9780881792126",
+    ":publisher": "Hartley & Marks",
+    ":year_published": "2012",
+    ":price": "39.95",
+    ":description": "Definitive guide to typography, covering everything from letterforms to page layout.",
+    ":cover_image": null,
+    ":quantity": 1,
+    ":reason": "asd",
+    ":requested_by": null
+}
+[14-Feb-2026 20:06:43 UTC] EXCEPTION in storageCreateRequest: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'type' at row 1
+[14-Feb-2026 20:06:43 UTC] Stack trace: #0 /home/libray.bcp-sms2.com/public_html/public/storage.php(213): PDOStatement->execute()
+#1 /home/libray.bcp-sms2.com/public_html/public/storage.php(83): storageCreateRequest()
+#2 {main}
+[14-Feb-2026 20:06:43 UTC] === storageCreateRequest failed ===
+[14-Feb-2026 20:06:43 UTC] Request creation failed: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'type' at row 1
+[14-Feb-2026 20:06:43 UTC] Stack trace: #0 /home/libray.bcp-sms2.com/public_html/public/storage.php(213): PDOStatement->execute()
+#1 /home/libray.bcp-sms2.com/public_html/public/storage.php(83): storageCreateRequest()
+#2 {main}
+[14-Feb-2026 20:09:21 UTC] Database connection successful
+[14-Feb-2026 20:09:55 UTC] Database connection successful
+[14-Feb-2026 20:09:56 UTC] Database connection successful
+[14-Feb-2026 20:09:57 UTC] Database connection successful
+[14-Feb-2026 20:09:59 UTC] Database connection successful
+[14-Feb-2026 20:10:00 UTC] Database connection successful
+[14-Feb-2026 20:10:01 UTC] Database connection successful
+[14-Feb-2026 20:10:01 UTC] Processing action: create_request
+[14-Feb-2026 20:10:01 UTC] Creating request for books: Man's Search for Meaning
+[14-Feb-2026 20:10:01 UTC] Item data: Array
+(
+    [id] => 13
+    [title] => Man's Search for Meaning
+    [author] => Viktor E. Frankl
+    [isbn] => 9780807014295
+    [category] => 
+    [category_id] => 2
+    [publisher] => Beacon Press
+    [year_published] => 2006
+    [price] => 14.99
+    [description] => Psychiatrist Viktor Frankl's memoir of survival in Nazi concentration camps and his psychological insights.
+    [is_active] => 1
+    [created_at] => 2026-02-12 02:15:25
+    [updated_at] => 
+    [total_copies] => 6
+    [available_copies] => 4
+    [category_name] => Psychology
+    [section_code] => B
+    [default_section] => B
+    [shelf_recommendation] => 1
+    [row_recommendation] => 1
+    [slot_recommendation] => 1
+)
+
+[14-Feb-2026 20:10:01 UTC] === storageCreateRequest started ===
+[14-Feb-2026 20:10:01 UTC] Type: books, User: null
+[14-Feb-2026 20:10:01 UTC] Generated request ID: REQ-20260214-6990D699A0DBE
+[14-Feb-2026 20:10:01 UTC] Quantity: 1, Reason: aaa
+[14-Feb-2026 20:10:01 UTC] Executing INSERT with params: {
+    ":request_id": "REQ-20260214-6990D699A0DBE",
+    ":type": "books",
+    ":remote_id": "13",
+    ":title": "Man's Search for Meaning",
+    ":author": "Viktor E. Frankl",
+    ":isbn": "9780807014295",
+    ":publisher": "Beacon Press",
+    ":year_published": "2006",
+    ":price": "14.99",
+    ":description": "Psychiatrist Viktor Frankl's memoir of survival in Nazi concentration camps and his psychological insights.",
+    ":cover_image": null,
+    ":quantity": 1,
+    ":reason": "aaa",
+    ":requested_by": null
+}
+[14-Feb-2026 20:10:01 UTC] EXCEPTION in storageCreateRequest: SQLSTATE[HY000]: General error: 1364 Field 'id' doesn't have a default value
+[14-Feb-2026 20:10:01 UTC] Stack trace: #0 /home/libray.bcp-sms2.com/public_html/public/storage.php(213): PDOStatement->execute()
+#1 /home/libray.bcp-sms2.com/public_html/public/storage.php(83): storageCreateRequest()
+#2 {main}
+[14-Feb-2026 20:10:01 UTC] === storageCreateRequest failed ===
+[14-Feb-2026 20:10:01 UTC] Request creation failed: SQLSTATE[HY000]: General error: 1364 Field 'id' doesn't have a default value
+[14-Feb-2026 20:10:01 UTC] Stack trace: #0 /home/libray.bcp-sms2.com/public_html/public/storage.php(213): PDOStatement->execute()
+#1 /home/libray.bcp-sms2.com/public_html/public/storage.php(83): storageCreateRequest()
+#2 {main}
